@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "krishinext"
+version = "1.0.0"
+description = "KrishiNext - B2B agricultural marketplace prototype (Python edition)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Team GalPals" }]
+license = { text = "MIT" }
+keywords = ["agriculture", "marketplace", "bangladesh", "prototype", "python"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.optional-dependencies]
+desktop = ["pywebview>=5.0"]
+
+[tool.setuptools]
+packages = ["krishinext"]
+
+[tool.setuptools.package-data]
+krishinext = ["ui/*", "ui/assets/*", "ui/assets/fonts/*"]
+
+[tool.vercel]
+# Vercel's Python runtime loads this WSGI callable for every request.
+# It reuses the existing dataset/API modules; no folders were moved.
+entrypoint = "krishinext.wsgi:app"

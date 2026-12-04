@@ -1,0 +1,7 @@
+# KrishiNext needs only the Python standard library.
+#
+# Optional: a native WebView2 window instead of the Edge app window.
+# pywebview>=5.0
+#
+# Install the optional window with:
+#   python -m pip install pywebview
